@@ -1,0 +1,12 @@
+html {
+  --color-page: #fef1de;
+  --header-color: #402218;
+  --subheader-color: #9d3b00;
+  --p-color: #131313;
+  --accentfarve-blå: #5c769a;
+  --accentfarve-gul: #efcf83;
+  --accentfarve-beige: #cdad95;
+}
+body {
+  background-color: var(--color-page);
+}
