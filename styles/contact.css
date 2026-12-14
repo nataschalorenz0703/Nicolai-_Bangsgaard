@@ -1,0 +1,6 @@
+.contact-form {
+  display: grid;
+  gap: 0.5rem;
+  margin: 2rem auto;
+  padding: 0 1.25rem;
+}

@@ -1,0 +1,367 @@
+/******************* MUTUAL / GLOBAL CSS ******************/
+
+/*** Cross-fade mellem sider ***/
+@view-transition {
+  navigation: auto;
+}
+
+html {
+  /*** Farver ***/
+  --color-page: #fef1de;
+  --color-surface: #402218;
+  --color-text: #121212;
+  --color-contrast: #9d3b00;
+  --color-border: #efcf83;
+  --color-accent: #5c769a;
+
+  /*** Lås vandret scrool ***/
+  overflow-x: hidden;
+
+  /*** Pointer på knapper ***/
+  a,
+  button {
+    cursor: pointer;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--color-page);
+  font-family: "Bricolage Grotesque";
+  color: var(--color-text);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/*** Fonte ***/
+
+h1 {
+  font-family: "Patua One";
+  color: var(--color-surface);
+}
+
+/******************* FORSIDE ******************/
+
+/******************* HEADER / MENU / NAV ******************/
+
+.site-header {
+  background-color: var(--color-surface);
+  border-bottom: 4px solid var(--color-border);
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1.25rem;
+
+  @media (min-width: 800px) {
+    padding: 1.5rem 3rem;
+  }
+}
+
+.logo img {
+  height: 64px;
+  width: auto;
+  cursor: pointer;
+
+  @media (min-width: 800px) {
+    height: 80px;
+  }
+}
+
+.site-nav .button {
+  width: 42px;
+  height: 30px;
+
+  border: 0;
+  background: url("../imgs/burgermenu_trommestik_symbol.webp") center / contain no-repeat; /* starter i centeret af button-boksen, fylder det hele ud og gentages ikke */
+  font-size: 0;
+
+  @media (min-width: 800px) {
+    display: none;
+  }
+}
+
+.menu {
+  inset: 5rem 1rem auto auto;
+  margin: 0;
+  padding: 1rem 1.5rem;
+  border: 0;
+  list-style: none;
+  background: var(--color-surface);
+
+  :hover {
+    color: var(--color-accent);
+    transition: color 0.2s ease;
+  }
+
+  @media (min-width: 800px) {
+    display: flex; /* viser menuen, selvom den er et popover */
+    gap: 3rem;
+    position: static; /* popover er fixed som standard */
+    inset: auto;
+    margin: 0 3rem 0 0;
+    padding: 0;
+    background: none;
+    overflow: visible;
+  }
+
+  & a {
+    display: block;
+    padding: 0.5rem 0;
+    color: var(--color-page);
+    text-decoration: none;
+    font-family: "Bricolage Grotesque", sans-serif;
+  }
+
+  @media (min-width: 800px) {
+    padding: 0;
+    font-weight: 700;
+    font-size: 1.1rem;
+  }
+}
+
+/******************* HERO ******************/
+
+.hero {
+  min-height: 86vh; /* vh = viewport height. 100vh betyder 100% af skærmens højde */
+  position: relative;
+  isolation: isolate;
+  padding: 1rem 1.25rem 0;
+  overflow: hidden; /* fordi bølgen overskride siden, gør dette at man ikke kan scrolle sidelæns */
+
+  @media (min-width: 800px) {
+    padding: 2rem 3rem 0;
+  }
+}
+
+h1 {
+  font-size: 1.75rem;
+
+  @media (min-width: 800px) {
+    font-size: 2.2rem;
+  }
+}
+
+/*** Interaktivt Logo ***/
+
+.interaktiv-logo {
+  display: grid;
+  grid-template-columns: repeat(20, 1fr);
+  grid-template-rows: repeat(20, 1fr);
+  aspect-ratio: 579 / 368; /* samme proportion som i Figma, hjælp fra AI til at udmåle dette og plaeringerne i grid */
+  gap: 0;
+  width: 80%;
+  margin: 2.5rem auto 1rem; /* mobil */
+
+  @media (min-width: 800px) {
+    position: absolute;
+    left: 8%;
+    top: 21%;
+    width: 48%;
+    margin: 0;
+  }
+}
+
+.cirkel {
+  background: var(--color-accent);
+  border: 0;
+  padding: 0;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.tromme-s {
+  grid-column: 4 / 10;
+  grid-row: 11 / 20;
+}
+.tromme-hh {
+  grid-column: 1 / 6;
+  grid-row: 3 / 11;
+}
+.tromme-ride {
+  grid-column: 16 / 21;
+  grid-row: 1 / 9;
+}
+.tromme-tom1 {
+  grid-column: 11 / 15;
+  grid-row: 3 / 9;
+}
+.tromme-bd {
+  grid-column: 7 / 11;
+  grid-row: 3 / 9;
+}
+.tromme-tom2 {
+  grid-column: 11 / 18;
+  grid-row: 11 / 21;
+}
+
+.nb-bogstaver {
+  grid-column: 4 / 17;
+  grid-row: 4 / 15;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none; /* ellers blokerer billedet for klik på cirklerne */
+  z-index: 1;
+}
+
+/*** Toggle Design ***/
+
+.interaktiv-logo-toggle {
+  position: relative; /* ligger sig under trommelogo i mobil */
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: fit-content;
+  margin: 0 auto;
+  cursor: pointer;
+
+  @media (min-width: 800px) {
+    position: absolute; /* vi styrer selv placeringen - og smider den op til højre */
+    top: 2.2rem;
+    right: 3rem;
+    margin: 0;
+    padding: 0.6rem 1.1rem;
+  }
+}
+
+.toggle-input {
+  position: absolute;
+  opacity: 0;
+}
+
+.toggle-switch {
+  position: relative;
+  display: block;
+  flex: none;
+  width: 56px;
+  height: 28px;
+  border-radius: 99px;
+  background: var(--color-accent);
+}
+
+.toggle-switch::before {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--color-border);
+  transition: transform 0.2s;
+}
+
+.toggle-input:checked + .toggle-switch::before {
+  transform: translateX(28px);
+}
+
+/*** Drumpad, når toggle er slået til ***/
+
+.interaktiv-logo[data-tilstand="open"] .cirkel {
+  animation: puf-op 1s ease-out;
+}
+
+@keyframes puf-op {
+  from {
+    transform: scale(0.8);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+.nb-bogstaver {
+  transition:
+    opacity 0.4s,
+    transform 0.4s;
+}
+
+.interaktiv-logo[data-tilstand="open"] .nb-bogstaver {
+  opacity: 0.15;
+  transform: scale(0.9);
+}
+
+.cirkel {
+  transition: transform 0.2s;
+}
+
+.interaktiv-logo[data-tilstand="open"] .cirkel:hover {
+  transform: scale(1.1);
+}
+
+.interaktiv-logo[data-tilstand="open"] .cirkel:active {
+  transform: scale(0.95);
+}
+
+/*** Dekorativ lydbølge ***/
+
+.deko-lydboelge {
+  position: absolute;
+  left: -25%;
+  bottom: 22%;
+  width: 150%;
+  max-width: none;
+  z-index: -1;
+  pointer-events: none; /** godt til dekorativt element - det kan ikke blokere for noget på sitet **/
+
+  @media (min-width: 800px) {
+    left: -10%;
+    bottom: 9%;
+    width: 150%;
+    height: 80%;
+    object-fit: fill;
+  }
+}
+
+/*** Billede af Nikolaj - plus surfaceløber til footer ***/
+
+.nb-trommespil {
+  position: absolute;
+  bottom: 0;
+  width: 95%;
+
+  @media (min-width: 800px) {
+    right: 3%;
+    width: 47%;
+  }
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 15%;
+  background: var(--color-surface);
+  z-index: -1;
+}
+
+/******************* FOOTER ******************/
+
+footer {
+  display: grid;
+  padding: 3rem;
+  background-color: var(--color-surface);
+  color: var(--color-page);
+  text-align: center;
+  gap: 1rem;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.1rem;
+
+  & a {
+    color: inherit;
+    text-decoration: none;
+
+    &:hover {
+      color: var(--color-accent);
+      transition: color 0.2s ease;
+    }
+  }
+}
