@@ -4,16 +4,126 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>forside</title>
-    <link rel="stylesheet" href="./login.js">
+    <title>About</title>
+
     <link rel="stylesheet" href="./styles/mutual_style.css">
+    <link rel="stylesheet" href="./styles/about.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Patua+One&display=swap"
+        rel="stylesheet">
+
     <meta name="robots" content="noindex">
-    <meta name="description" content="this page is about the drummer and composer Nikolaj Bangsgaard">
+    <meta name="description" content="This page is about the drummer and composer Nikolaj Bangsgaard">
 </head>
 
-<body>
+<body class="body">
 
+    <header class="header">
+
+        <div class="logo">
+            <a href="index.html">
+                <img src="imgs/logo.png" alt="logo">
+            </a>
+        </div>
+
+        <button class="burger" aria-label="Åbn menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-menu">
+            <a href="index.html">Homepage</a>
+            <a href="about.html">About</a>
+            <a href="music.html">Music</a>
+            <a href="shows.html">Shows</a>
+        </nav>
+
+    </header>
+
+    <h1 class="h1">The man behind the music</h1>
+    <div class="video-container">
+        <video controls>
+            <source src="imgs/Nikolaj_Bangsgaard_minidocs_final-compressed.mp4" type="video/mp4">
+        </video>
+    </div>
+    <div class="waves-container">
+        <img src="imgs/lydbølger.png" alt="" class="waves">
+    </div>
+
+    <div class="grid_1-1">
+        <div>
+            <img src="imgs/trommer.webp" alt="Nikolajs trommesæt" class="trommer">
+        </div>
+
+        <div class="tekst-boks">
+            <h2 class="h2">Where the Music Began</h2>
+
+            <p class="tekst">
+                Nikolaj’s interest in music began at an early age. Part of his inspiration came from his sister’s choir
+                concerts, which
+                sparked his curiosity about the world of music.
+
+            </p>
+
+            <p class="tekst">
+                Later, he began taking drum lessons with a teacher who helped further develop his musical interest and
+                passion.
+            </p>
+
+            <p class="tekst">
+                Today, Nikolaj works as a freelance musician, primarily focusing on jazz and exploring music through his
+                work as a
+                drummer.
+            </p>
+        </div>
+    </div>
+
+    <section class="facts-section">
+
+        <p class="factoverskrift">NIKOLAJ · FUN FACTS ABOUT NIKOLAJ</p>
+
+        <div class="facts-grid">
+
+            <div class="fact">
+                <span class="fact-number">01</span>
+                <div class="fact-line"></div>
+                <h3 class="h3">Vejle in His Blood</h3>
+
+
+                <p class="tekst">This is where the story began. Nikolaj was born and raised in Vejle.</p>
+            </div>
+
+            <div class="fact">
+                <span class="fact-number">02</span>
+                <div class="fact-line"></div>
+                <h3 class="h3">Red and White</h3>
+                <p class="tekst">Music plays a big part in his life, but his heart also belongs to Arsenal.</p>
+            </div>
+
+            <div class="fact">
+                <span class="fact-number">03</span>
+                <div class="fact-line"></div>
+                <h3 class="h3">Born in 1998</h3>
+                <p class="tekst">Born in 1998, he has had plenty of rhythm in his life ever since.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="footer"></div>
+
+        <p class="footer-tekst">Nikolaj Bangsgaard</p>
+    </footer>
+
+    <script src="https://player.vimeo.com/api/player.js"></script>
     <script src="./login.js"></script>
+
 </body>
 
 </html>
