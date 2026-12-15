@@ -33,7 +33,7 @@ main {
 /*------------------------
 SITE HEADER OG NAV
 --------------------------*/
-.site-header {
+/* .site-header {
   grid-column: 1 / -1;
   background-color: var(--secondary-color);
   position: relative;
@@ -198,7 +198,7 @@ SITE HEADER OG NAV
 .site-nav .menupng,
 .menupng {
   width: 50px;
-}
+} */
 
 /*---------------------
 CARD OG GRID

@@ -21,26 +21,26 @@
 
 <body class="body">
 
-    <header class="header">
+    <header class="site-header">
+        <div class="header-content">
 
-        <div class="logo">
-            <a href="index.html">
-                <img src="imgs/logo.png" alt="logo">
-            </a>
+            <div class="logo">
+                <a href="index.html">
+                    <img src="./imgs/logo_nb.webp" alt="Nikolaj Bangsgaard - Logo">
+                </a>
+            </div>
+
+
+            <nav class="site-nav">
+                <button type="button" popovertarget="menu" class="button" aria-label="Menu">☰</button>
+                <ul id="menu" class="menu" popover>
+                    <li><a href="./about.html">About</a></li>
+                    <li><a href="./shows.html">Shows</a></li>
+                    <li><a href="./music.html">Music</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                </ul>
+            </nav>
         </div>
-
-        <button class="burger" aria-label="Åbn menu" aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
-
-        <nav class="nav-menu">
-            <a href="index.html">Homepage</a>
-            <a href="about.html">About</a>
-            <a href="music.html">Music</a>
-            <a href="shows.html">Shows</a>
-        </nav>
 
     </header>
 
@@ -116,9 +116,8 @@
     </section>
 
     <footer>
-        <div class="footer"></div>
-
-        <p class="footer-tekst">Nikolaj Bangsgaard</p>
+        <a href="https://www.instagram.com/nikolajbangsgaard/">Instagram</a>
+        <a href="./contact.html">Contact</a>
     </footer>
 
     <script src="https://player.vimeo.com/api/player.js"></script>

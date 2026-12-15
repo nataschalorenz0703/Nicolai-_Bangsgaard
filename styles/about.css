@@ -20,7 +20,7 @@ body {
 }
 
 /* Header */
-.header {
+/* .header {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -71,6 +71,7 @@ body {
   background: #efcf83;
   margin: 6px 0;
 }
+*/
 
 /* Overskrifter */
 .h1 {
@@ -250,7 +251,7 @@ body {
   margin: 0;
 }
 
-/* Footer */
+/* Footer
 footer {
   display: block;
   background: #402218;
@@ -258,7 +259,7 @@ footer {
   width: 100%;
   min-height: 100px;
   padding: 20px;
-}
+} */
 
 /* Mobil */
 @media (max-width: 768px) {
