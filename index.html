@@ -1,25 +1,115 @@
 <!DOCTYPE html>
-<html lang="da">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>forside</title>
+    <meta name="robots" content="noindex">
+
+    <!--FONTE -->
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Patua+One&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap"
+        rel="stylesheet">
+
+
+    <link rel="icon" href="./imgs/favicon_nikolaj_bangsggaard.png" />
+    <title>Nikolaj Bangsgaard - Home</title>
+    <meta name="description" content="This page is about the drummer and composer Nikolaj Bangsgaard">
+
     <link rel="stylesheet" href="./login.js">
     <link rel="stylesheet" href="./styles/mutual_style.css">
-    <meta name="robots" content="noindex">
-    <meta name="description" content="this page is about the drummer and composer Nikolaj Bangsgaard">
 </head>
 
 <body>
 
+    <header class="site-header">
+        <div class="header-content">
+
+            <div class="logo">
+                <a href="index.html">
+                    <img src="./imgs/logo_nb.webp" alt="Nikolaj Bangsgaard - Logo">
+                </a>
+            </div>
+
+
+            <nav class="site-nav">
+                <button type="button" popovertarget="menu" class="button" aria-label="Menu">☰</button>
+                <ul id="menu" class="menu" popover>
+                    <li><a href="./about.html">About</a></li>
+                    <li><a href="./shows.html">Shows</a></li>
+                    <li><a href="./music.html">Music</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+
+    </header>
 
 
 
+    <main>
+        <div class="hero">
+
+            <h1>Nikolaj Bangsgaard</h1>
+            <p>Drummer and composer based in Copenhagen</p>
+
+            <div class="interaktiv-logo">
+                <button class="cirkel tromme-s" aria-label="Tromme - Snare">
+                    <audio class="lyd-s" src="/sound/s_nb.mp3" preload="auto"></audio>
+                </button>
+
+                <button class="cirkel tromme-hh" aria-label="Tromme - Hi-hat">
+                    <audio class="lyd-hh" src="/sound/hh_nb.mp3" preload="auto"></audio>
+                </button>
+
+                <button class="cirkel tromme-ride" aria-label="Tromme - Ride Cymbal">
+                    <audio class="lyd-ride" src="/sound/ride_nb.mp3" preload="auto"></audio>
+                </button>
+
+                <button class="cirkel tromme-tom1" aria-label="Tromme - Tom 1">
+                    <audio class="lyd-tom1" src="./sound/tom1_nb.mp3" preload="auto"></audio>
+                </button>
+
+                <button class="cirkel tromme-bd" aria-label="Tromme - Bass Drums">
+                    <audio class="lyd-bd" src="./sound/bd_nb.mp3" preload="auto"></audio>
+                </button>
+
+                <button class="cirkel tromme-tom2" aria-label="Tromme - Tom 2">
+                    <audio class="lyd-tom2" src="./sound/tom2_nb.mp3" preload="auto"></audio>
+                </button>
+
+                <img class="nb-bogstaver" src="./imgs/nb_bogstaver_1.svg" alt="NB">
+                <audio class="toggle-open-sound" src="./sound/opensound_nb.mp3" preload="auto"></audio>
+            </div>
 
 
+            <label class="interaktiv-logo-toggle">
+                <input type="checkbox" class="toggle-input">
+                <span class="toggle-switch"></span>
+                <span class="toggle-text">Toggle my drums</span>
+            </label>
+
+            <img class="deko-lydboelge" src="./imgs/lyd_boelge_forside_1.webp" alt="">
+            <img class="nb-trommespil" src="./imgs/nikolaj_bangsgaard_forside.webp" alt="Nikolaj Bangsgaard på trommer">
+
+
+        </div>
+    </main>
+
+    <footer>
+        <a href="https://www.instagram.com/nikolajbangsgaard/">Instagram</a>
+        <a href="./contact.html">Contact</a>
+    </footer>
 
     <script src="./login.js"></script>
+    <script src="./script.js"></script>
 </body>
 
 </html>
