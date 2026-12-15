@@ -20,14 +20,6 @@ if (toggle && logo && openSound && bd && bdLyd && s && sLyd && hh && hhLyd && ri
   function skiftToggle() {
     if (toggle.checked) {
       logo.dataset.tilstand = "open";
-    } else {
-      logo.dataset.tilstand = "closed";
-    }
-  }
-
-  function skiftToggle() {
-    if (toggle.checked) {
-      logo.dataset.tilstand = "open";
       openSound.currentTime = 0;
       openSound.play();
     } else {
