@@ -30,17 +30,25 @@
 <body>
     <header class="site-header">
         <div class="header-content">
-            <a href="index.html"><img class="logo" src="./imgs/LOGO.png" alt="Logo"></a>
+
+            <div class="logo">
+                <a href="index.html">
+                    <img src="./imgs/logo_nb.webp" alt="Nikolaj Bangsgaard - Logo">
+                </a>
+            </div>
+
+
             <nav class="site-nav">
-                <button popovertarget="menu"><img class="menupng" src="./imgs/menu.png" alt=""></button>
-                <ul class="menu nav-popover" id="menu" popover>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="music.html">Music</a></li>
-                    <li><a href="shows.html">Shows</a></li>
+                <button type="button" popovertarget="menu" class="button" aria-label="Menu">☰</button>
+                <ul id="menu" class="menu" popover>
+                    <li><a href="./about.html">About</a></li>
+                    <li><a href="./shows.html">Shows</a></li>
+                    <li><a href="./music.html">Music</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
                 </ul>
             </nav>
         </div>
+
     </header>
     <main>
         <main>
@@ -247,7 +255,10 @@
             </div>
         </main>
     </main>
-    <footer></footer>
+    <footer>
+        <a href="https://www.instagram.com/nikolajbangsgaard/">Instagram</a>
+        <a href="./contact.html">Contact</a>
+    </footer>
     <script src="./login.js"></script>
 </body>
 

@@ -35,7 +35,7 @@ body {
   overflow-x: hidden;
 }
 
-/*****mobil****/
+/*****mobil
 
 .header {
   background-color: var(--header);
@@ -55,6 +55,7 @@ body {
 .nav {
   display: none;
 }
+****/
 
 .music-main {
   flex: 1;
@@ -204,7 +205,7 @@ body {
   body {
     background-position: center 250px;
   }
-
+  /*
   .header {
     padding: 0.85rem 3rem;
   }
@@ -225,6 +226,7 @@ body {
     text-decoration: underline;
     text-underline-offset: 5px;
   }
+    */
 
   .music-main {
     padding: 2.2rem 2.5rem 2rem;

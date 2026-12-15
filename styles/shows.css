@@ -32,7 +32,7 @@ main {
 
 /*------------------------
 SITE HEADER OG NAV
---------------------------*/
+
 .site-header {
   grid-column: 1 / -1;
   background-color: var(--secondary-color);
@@ -199,6 +199,7 @@ SITE HEADER OG NAV
 .menupng {
   width: 50px;
 }
+--------------------------*/
 
 /*---------------------
 CARD OG GRID
@@ -394,7 +395,7 @@ POPOVER POPUP & BACKDROP
   font-weight: bold;
   color: var(--accent-color-three);
   list-style-position: inside;
-  s @media (min-width: 600px) {
+  @media (min-width: 600px) {
     padding-left: 1rem;
     list-style-position: inside;
   }

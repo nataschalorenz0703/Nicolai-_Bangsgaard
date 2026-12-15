@@ -19,7 +19,7 @@ body {
   padding: 0;
 }
 
-/* Header */
+/* Header 
 .header {
   display: flex;
   justify-content: space-between;
@@ -55,7 +55,7 @@ body {
   color: #934116;
 }
 
-/* Burger */
+/* Burger 
 .burger {
   display: none;
   background: none;
@@ -71,6 +71,7 @@ body {
   background: #efcf83;
   margin: 6px 0;
 }
+*/
 
 /* Overskrifter */
 .h1 {
