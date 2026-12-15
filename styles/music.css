@@ -24,7 +24,7 @@ html {
 
 body {
   background-color: var(--baggrund);
-  background-image: url("../imgs/musicimgs/linjer.png");
+  background-image: url("../imgs/linjer.png");
   background-repeat: no-repeat;
   background-position: center 200px;
   background-size: 100% auto;
