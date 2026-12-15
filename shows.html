@@ -4,14 +4,250 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>forside</title>
+    <title>Shows | Nikolaj Bangsgaard</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="./favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+
     <link rel="stylesheet" href="./login.js">
     <link rel="stylesheet" href="./styles/mutual_style.css">
+    <link rel="stylesheet" href="./styles/shows.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Patua+One&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap"
+        rel="stylesheet">
+
     <meta name="robots" content="noindex">
     <meta name="description" content="this page is about the drummer and composer Nikolaj Bangsgaard">
 </head>
 
 <body>
+    <header class="site-header">
+        <div class="header-content">
+            <a href="index.html"><img class="logo" src="./imgs/LOGO.png" alt="Logo"></a>
+            <nav class="site-nav">
+                <button popovertarget="menu"><img class="menupng" src="./imgs/menu.png" alt=""></button>
+                <ul class="menu nav-popover" id="menu" popover>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="music.html">Music</a></li>
+                    <li><a href="shows.html">Shows</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <main>
+            <div class="grid_1">
+
+                <div class="popover_style">
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="./imgs/soehesten.webp" alt="Placeholder image">
+                            <div class="image-text">
+                                <h2>Søhesten</h2>
+                                <h3>dec. 2nd w. Andreas Toftemark</h3>
+                            </div>
+                        </div>
+                        <div>
+                            <button class="button" popovertarget="popup-soehesten">Read more</button>
+                        </div>
+
+                        <div id="popup-soehesten" class="min-popup" popover>
+                            <button type="button" class="luk-knap" popovertarget="popup-soehesten"
+                                popovertargetaction="hide" aria-label="Luk vindue">
+                                ✕ Luk
+                            </button>
+                            <img src="./imgs/soehesten.webp" alt="Billede af Søhesten">
+                            <div class="popup_indhold">
+                                <h3 class="popover_text">Søhesten</h3>
+                                <p>Experience an intimate and energetic jazz evening as drummer Nikolaj Bangsgaard and
+                                    saxophonist Andreas Toftemark take
+                                    the stage at Søhesten. With roots in the New York jazz scene, they deliver a modern
+                                    intensity and sharp interplay—up
+                                    close and personal with the audience.</p>
+                                <li class="list">Location: Søhesten, Sølvgade 103, København K</li>
+                                <li class="list">Date: 2. december</li>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="popover_style">
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="./imgs/charlie_scotts.webp" alt="Billede af Charlie Scotts">
+                            <div class="image-text">
+                                <h2>Charlie Scotts</h2>
+                                <h3>dec. 5th w. bangsgaard group</h3>
+                            </div>
+                        </div>
+                        <div>
+                            <button class="button" popovertarget="popup-charliescotts">Read more</button>
+                        </div>
+
+                        <div id="popup-charliescotts" class="min-popup" popover>
+                            <button type="button" class="luk-knap" popovertarget="popup-charliescotts"
+                                popovertargetaction="hide" aria-label="Luk vindue">
+                                ✕ Luk
+                            </button>
+                            <img src="./imgs/charlie_scotts.webp" alt="Charlie Scotts">
+                            <div class="popup_indhold">
+                                <h3 class="popover_text">Charlie Scott's</h3>
+                                <p>Experience an authentic, swinging jazz evening as Nikolaj Bangsgaard and his group
+                                    take over the iconic jazz bar Charlie
+                                    Scott’s. Within the classic, dimly lit setting on Skindergade, the band delivers
+                                    intimate interplay, deep swing, and
+                                    high energy—up close and personal with the audience.</p>
+                                <li class="list">Location: Charlie Scott's, Skindergade 43, København K</li>
+                                <li class="list">Date: 5. december</li>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="popover_style">
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="./imgs/odeon.webp" alt="Billede af Odeon">
+                            <div class="image-text">
+                                <h2>Odeon</h2>
+                                <h3>dec. 17th w. emil madsen</h3>
+                            </div>
+                        </div>
+                        <div>
+                            <button class="button" popovertarget="popup-odeon">Read more</button>
+                        </div>
+
+                        <div id="popup-odeon" class="min-popup" popover>
+                            <button type="button" class="luk-knap" popovertarget="popup-odeon"
+                                popovertargetaction="hide" aria-label="Luk vindue">
+                                ✕ Luk
+                            </button>
+                            <img src="./imgs/odeon.webp" alt="Billede af Odeon">
+                            <div class="popup_indhold">
+                                <h3 class="popover_text">Odeon</h3>
+                                <p>Look forward to an atmospheric and intimate concert experience when drummer Nikolaj
+                                    Bangsgaard and Emil Madsen take the
+                                    stage at Odeon. Together, they create a vibrant musical space that allows for deep
+                                    immersion, dynamic range, and sharp,
+                                    cohesive interplay.</p>
+                                <li class="list">Location: Odeon, Odeons Kvarter 1, Odense C</li>
+                                <li class="list">Date: 17. december</li>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="popover_style">
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="./imgs/everdrup_church.webp" alt="Billede af Everdrup Church">
+                            <div class="image-text">
+                                <h2>Everdrup Church</h2>
+                                <h3>dec. 26th w. alexander bak trio</h3>
+                            </div>
+                        </div>
+                        <div>
+                            <button class="button" popovertarget="popup-everdrupchurch">Read more</button>
+                        </div>
+
+                        <div id="popup-everdrupchurch" class="min-popup" popover>
+                            <button type="button" class="luk-knap" popovertarget="popup-everdrupchurch"
+                                popovertargetaction="hide" aria-label="Luk vindue">
+                                ✕ Luk
+                            </button>
+                            <img src="./imgs/everdrup_church.webp" alt="Billede af Everdrup Church">
+                            <div class="popup_indhold">
+                                <h3 class="popover_text">Everdrup Church</h3>
+                                <p>Experience a special and atmospheric concert within the beautiful acoustics of
+                                    Everdrup Church, featuring Nikolaj
+                                    Bangsgaard performing alongside the Alexander Bak Trio. The historic setting
+                                    provides the perfect backdrop for intimate
+                                    jazz, characterized by warmth, dynamics, and musical serenity.</p>
+                                <li class="list">Location: Everdrup Kirke, Everdrupvej 20, Tappernøje</li>
+                                <li class="list">Date: 26. december</li>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="popover_style">
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="./imgs/joergens_bar.webp" alt="Billede af Jørgens Bar">
+                            <div class="image-text">
+                                <h2>Sct. Jørgens</h2>
+                                <h3>dec. 26th w. alexander bak trio</h3>
+                            </div>
+                        </div>
+                        <div>
+                            <button class="button" popovertarget="popup-joergensbar">Read more</button>
+                        </div>
+
+                        <div id="popup-joergensbar" class="min-popup" popover>
+                            <button type="button" class="luk-knap" popovertarget="popup-joergensbar"
+                                popovertargetaction="hide" aria-label="Luk vindue">
+                                ✕ Luk
+                            </button>
+                            <img src="./imgs/joergens_bar.webp" alt="Billede af Jørgens Bar">
+                            <div class="popup_indhold">
+                                <h3 class="popover_text">Sct. Jørgens Bar</h3>
+                                <p>Join us for an intimate and energetic jazz evening at Sct. Jørgens, where the Nikolaj
+                                    Bangsgaard and Alexander Bak Trio
+                                    will take the audience deep into the music. Expect tight interplay, a palpable joy
+                                    of playing, and lively improvisation
+                                    in a cozy setting.</p>
+                                <li class="list">Location: Sct. Jørgens bar, København</li>
+                                <li class="list">Date: 26. december</li>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="popover_style">
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="./imgs/soehesten.webp" alt="Billede af Søhesten">
+                            <div class="image-text">
+                                <h2>Søhesten</h2>
+                                <h3>jan. 27th w. per møllehøj</h3>
+                            </div>
+                        </div>
+                        <div>
+                            <button class="button" popovertarget="popup-soehesten-jan">Read more</button>
+                        </div>
+
+                        <div id="popup-soehesten-jan" class="min-popup" popover>
+                            <button type="button" class="luk-knap" popovertarget="popup-soehesten-jan"
+                                popovertargetaction="hide" aria-label="Luk vindue">
+                                ✕ Luk
+                            </button>
+                            <img src="./imgs/soehesten.webp" alt="Billede af Søhesten">
+                            <div class="popup_indhold">
+                                <h3 class="popover_text">Søhesten</h3>
+                                <p>The year kicks off with an intimate jazz evening at Søhesten, as Nikolaj Bangsgaard
+                                    and guitarist Per Møllehøj join
+                                    forces on stage. With lyrical intensity, warm textures, and playful interplay, they
+                                    deliver an engaging concert
+                                    experience, up close with the audience.</p>
+                                <li class="list">Location: Søhesten, Sølvgade 103, København K</li>
+                                <li class="list">Date: 27. januar</li>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </main>
+    <footer></footer>
     <script src="./login.js"></script>
 </body>
 
