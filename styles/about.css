@@ -1,0 +1,323 @@
+/* Grundopsætning */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+.tekst {
+  font-family: "Bricolage Grotesque", sans-serif;
+}
+.body {
+  background-color: #fef1de;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin: 0;
+  padding: 20px 50px;
+  background-color: #402218;
+  border-bottom: 3px solid #efcf83;
+}
+
+.logo img {
+  width: 65px;
+  height: auto;
+  display: block;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #fff1df;
+  font-size: 14px;
+  letter-spacing: 2px;
+  transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+  color: #934116;
+}
+
+/* Burger */
+.burger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.burger span {
+  display: block;
+  width: 27px;
+  height: 2px;
+  background: #efcf83;
+  margin: 6px 0;
+}
+
+/* Overskrifter */
+.h1 {
+  color: #9d3b00;
+  text-align: center;
+  font-family: "Patua One", serif;
+  font-size: 50px;
+}
+
+.h2 {
+  color: #9d3b00;
+  text-align: center;
+  font-family: "Patua One", serif;
+  font-size: larger;
+}
+
+.h3 {
+  font-family: "Patua One", serif;
+}
+
+/* Video */
+
+.video-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 40px auto;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.video-container video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Lydbølger */
+.waves-container {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.waves {
+  display: block;
+  width: 110%;
+  max-width: none;
+  height: auto;
+  margin-left: -5%;
+}
+
+.grid_1-1 {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: 65px;
+  max-width: 1450px;
+  margin: 70px auto;
+  padding: 0 50px;
+}
+
+.trommer {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  border: 12px solid #5c769a;
+  display: block;
+}
+
+.tekst-boks {
+  max-width: 650px;
+  padding: 20px 0;
+}
+
+.tekst-boks .h2 {
+  font-family: "Patua One", serif;
+  color: #91421f;
+  font-size: 38px;
+  line-height: 1.2;
+  text-align: left;
+  margin: 0 0 28px;
+}
+
+.tekst-boks .tekst {
+  font-family: "Bricolage Grotesque", sans-serif;
+  color: #49382f;
+  font-size: 17px;
+  line-height: 1.7;
+  margin: 0 0 20px;
+}
+
+@media (max-width: 768px) {
+  .grid_1-1 {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 0 20px;
+    margin: 40px auto;
+  }
+
+  .trommer {
+    height: auto;
+  }
+
+  .tekst-boks {
+    padding: 0;
+  }
+
+  .tekst-boks .h2 {
+    font-size: 30px;
+    text-align: left;
+  }
+
+  .tekst-boks .tekst {
+    font-size: 16px;
+  }
+}
+
+/* Facts */
+.facts-section {
+  padding: 60px 50px;
+  background-color: #fff1df;
+}
+
+.factoverskrift {
+  color: #9d3b00;
+  font-size: 14px;
+  letter-spacing: 4px;
+  font-weight: bold;
+  margin-bottom: 70px;
+}
+
+.facts-section h2 {
+  color: #9d3b00;
+  font-size: 65px;
+  margin-bottom: 90px;
+}
+
+.facts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+}
+
+.fact {
+  display: flex;
+  flex-direction: column;
+}
+
+.fact-number {
+  color: #5c769a;
+  font-size: 65px;
+  margin-bottom: 20px;
+}
+
+.fact-line {
+  width: 100%;
+  height: 1px;
+  background-color: #9d3b00;
+  margin-bottom: 25px;
+}
+
+.fact h3 {
+  color: #9d3b00;
+  font-size: 30px;
+  margin: 0 0 10px;
+}
+
+.fact p {
+  color: #402218;
+  font-size: 17px;
+  margin: 0;
+}
+
+/* Footer */
+footer {
+  display: block;
+  background: #402218;
+  color: #fff1df;
+  width: 100%;
+  min-height: 100px;
+  padding: 20px;
+}
+
+/* Mobil */
+@media (max-width: 768px) {
+  .header {
+    padding: 20px 25px;
+  }
+
+  .burger {
+    display: block;
+    z-index: 1001;
+  }
+
+  .nav-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #fff1df;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    padding: 30px 0;
+    z-index: 1000;
+  }
+
+  .nav-menu.active {
+    display: flex;
+  }
+
+  .h1 {
+    font-size: 30px;
+  }
+
+  .grid_1-1 {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 0 20px;
+    margin: 40px auto;
+  }
+
+  .facts-section {
+    padding: 40px 25px;
+  }
+
+  .facts-section h2 {
+    font-size: 40px;
+    margin-bottom: 50px;
+  }
+
+  .facts-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .fact-number {
+    font-size: 50px;
+  }
+}
+.footer-tekst {
+  color: #baa89e;
+}
