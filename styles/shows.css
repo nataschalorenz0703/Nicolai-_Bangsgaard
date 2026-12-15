@@ -1,0 +1,433 @@
+/*------------------------
+CSS RESET & VARIABLER
+--------------------------*/
+html {
+  --primary-color: #fef1de;
+  --secondary-color: #402218;
+  --accent-color-one: #9d3b00;
+  --accent-color-two: #cdad95;
+  --accent-color-three: #5c769a;
+  --accent-color-four: #efcf83;
+  --text-color: #131313;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: clip;
+  background-color: var(--primary-color);
+}
+
+/*------------------------
+BAGGRUND MED LINJER
+--------------------------*/
+main {
+  background-image: url("../imgs/linjer.png");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+/*------------------------
+SITE HEADER OG NAV
+--------------------------*/
+.site-header {
+  grid-column: 1 / -1;
+  background-color: var(--secondary-color);
+  position: relative;
+  border-bottom: 6px solid var(--accent-color-four);
+}
+
+.site-header img {
+  width: 100px;
+  padding: 0.5rem;
+}
+
+@media (min-width: 600px) {
+  .site-header {
+    padding: 1rem;
+  }
+}
+
+.site-header::after {
+  content: "";
+  position: absolute;
+  bottom: -20px;
+  left: 0;
+  width: 100%;
+  height: 40px;
+  background-size: 40px 40px;
+  z-index: -1;
+}
+
+.header-content {
+  grid-column: 2;
+  width: 100%;
+  min-height: 4rem;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  font-family: "Patua One", serif;
+}
+
+.site-logo {
+  grid-column: 1;
+  justify-self: start;
+  font-weight: 700;
+  text-decoration: none;
+  font-family: "bloomregular", serif;
+  font-size: 2rem;
+}
+
+.site-nav {
+  grid-column: 2;
+  justify-self: end;
+  color: var(--primary-color);
+}
+
+[popover].nav-popover {
+  position: fixed;
+  inset-inline: 0;
+  top: 0.3rem;
+  bottom: auto;
+  width: 100vw;
+  height: auto;
+  max-width: none;
+  max-height: 100dvh;
+  margin: 0;
+  padding: 1rem 2rem;
+  border: none;
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+  box-sizing: border-box;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(-16px);
+  transition:
+    transform 0.3s ease,
+    opacity 0.3s ease,
+    display 0.3s ease allow-discrete,
+    overlay 0.3s ease allow-discrete;
+}
+
+[popover].nav-popover:popover-open {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  opacity: 0.95;
+  transform: translateY(0);
+}
+
+@starting-style {
+  [popover].nav-popover:popover-open {
+    opacity: 0;
+    transform: translateY(-16px);
+  }
+}
+
+[popover].nav-popover li {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 0 0 0 10px;
+  font-size: 1.5rem;
+  line-height: 1.1;
+}
+
+[popover].nav-popover a {
+  display: block;
+  padding: 0.15rem 0;
+  line-height: 1.1;
+}
+
+.site-nav button {
+  padding: 0.4rem 0.7rem;
+  font-size: 1.3rem;
+  border: none;
+  font-family: "Patua One", serif;
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+}
+
+@media (min-width: 601px) {
+  .site-nav button {
+    display: none !important;
+  }
+}
+
+.menu {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  position-area: bottom span-right;
+}
+
+@media (min-width: 600px) {
+  .menu {
+    display: flex !important;
+    gap: 1rem;
+    padding: 0;
+    border: none;
+    background: none;
+    position: static !important;
+    inset: auto !important;
+    width: auto !important;
+    height: auto !important;
+    max-height: none !important;
+    max-width: none !important;
+    overflow: visible !important;
+    opacity: 1 !important;
+    scale: 1 !important;
+    transform: none !important;
+  }
+}
+
+.menu a {
+  display: block;
+  padding: 0.4rem 0;
+  color: var(--primary-color);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: var(--accent-color-four);
+}
+
+.site-nav .menupng,
+.menupng {
+  width: 50px;
+}
+
+/*---------------------
+CARD OG GRID
+-----------------------*/
+.grid_1 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  padding: 1rem;
+}
+
+@media (min-width: 600px) {
+  .grid_1 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 3.5rem;
+  }
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--accent-color-three);
+  border-radius: 1rem;
+  padding-bottom: 0.5rem;
+  box-shadow: 1px 1px 6px 0px rgba(0, 0, 0, 0.47);
+  transition: all 0.5s ease;
+}
+
+.card:hover {
+  scale: 1.03;
+}
+
+.card-image {
+  display: grid;
+  width: 98%;
+  margin: 0.2rem auto 0;
+}
+
+.card-image > * {
+  grid-area: 1 / 1;
+}
+
+.card-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-top-left-radius: 1rem;
+  border-top-right-radius: 1rem;
+  border: 1px solid var(--accent-color-three);
+}
+
+.image-text {
+  place-self: center;
+  text-align: center;
+  padding: 1rem;
+  color: var(--text-color);
+}
+
+.image-text h2,
+.image-text h3 {
+  margin: 0.25rem 0;
+  font-size: 2rem;
+  font-family: "Patua One", serif;
+  color: var(--accent-color-four);
+}
+
+.image-text h3 {
+  font-family: "Bricolage Grotesque", serif;
+  font-weight: lighter;
+}
+
+.card .button {
+  background-color: var(--accent-color-four);
+  color: var(--accent-color-three);
+  display: block;
+  border-radius: 1rem;
+  font-size: 1.5rem;
+  font-family: "Patua One", serif;
+  border: none;
+  width: 90%;
+  margin: 0.75rem auto 1rem auto;
+  padding: 0.65rem 1.5rem;
+  box-sizing: border-box;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card .button:hover {
+  color: var(--accent-color-four);
+  background-color: var(--accent-color-one);
+}
+
+/*---------------------
+POPOVER POPUP & BACKDROP
+-----------------------*/
+.min-popup {
+  width: 90%;
+  max-width: 440px;
+  border-radius: 1rem;
+  border: none;
+  background-color: var(--accent-color-four);
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(0.96) translateY(8px);
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease,
+    overlay 0.25s ease allow-discrete,
+    display 0.25s ease allow-discrete;
+  @media (min-width: 600px) {
+    max-width: 70%;
+    height: 80%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.min-popup img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 1rem;
+  margin-bottom: -1rem;
+  @media (min-width: 600px) {
+    max-width: 50%;
+    max-width: 100%;
+  }
+}
+
+.min-popup h3 {
+  padding-left: 0.3rem;
+  font-family: "Patua One", serif;
+  font-size: 2rem;
+  color: #402218;
+  margin-bottom: 0.3rem;
+  @media (min-width: 600px) {
+    padding-left: 1rem;
+  }
+}
+
+.min-popup p {
+  padding-left: 0.5rem;
+  font-family: "Bricolage Grotesque", serif;
+  color: var(--secondary-color);
+  margin-top: 0;
+  @media (min-width: 600px) {
+    padding-left: 1rem;
+  }
+}
+
+.min-popup:popover-open {
+  opacity: 1;
+  pointer-events: auto;
+  transform: scale(1) translateY(0);
+}
+
+@starting-style {
+  .min-popup:popover-open {
+    opacity: 0;
+    transform: scale(0.96) translateY(8px);
+  }
+}
+
+.min-popup::backdrop {
+  background-color: rgba(0, 0, 0, 0);
+  backdrop-filter: blur(0px);
+  transition:
+    background-color 0.25s ease,
+    backdrop-filter 0.25s ease,
+    overlay 0.25s ease allow-discrete,
+    display 0.25s ease allow-discrete;
+}
+
+.min-popup:popover-open::backdrop {
+  background-color: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(2px);
+}
+
+@starting-style {
+  .min-popup:popover-open::backdrop {
+    background-color: rgba(0, 0, 0, 0);
+    backdrop-filter: blur(0px);
+  }
+}
+
+.list {
+  padding-left: 0.3rem;
+  padding-bottom: 1rem;
+  list-style: circle;
+  font-family: "Bricolage Grotesque", serif;
+  font-weight: bold;
+  color: var(--accent-color-three);
+  list-style-position: inside;
+  s @media (min-width: 600px) {
+    padding-left: 1rem;
+    list-style-position: inside;
+  }
+}
+
+.luk-knap {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 2;
+  background-color: #402218;
+  color: var(--accent-color-four);
+  border: none;
+  border-radius: 999px;
+  padding: 0.4rem 0.75rem;
+  font-family: "Bricolage Grotesque", serif;
+  font-weight: bold;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.luk-knap:hover {
+  opacity: 0.9;
+  transform: scale(1.03);
+}
+.popup_indhold {
+  @media (min-width: 600px) {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Lodret midte */
+    padding: 1.5rem;
+  }
+}
